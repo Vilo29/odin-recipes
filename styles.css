@@ -1,0 +1,72 @@
+/* Resetting box-sizing */
+html {
+    box-sizing: border-box;
+    background-color: #1B211A;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+*, 
+*::before, 
+*::after {
+    box-sizing: inherit;
+}
+
+/* Homepage style and layout */
+.homepage-container {
+    width: 600px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.title { /* Homepage and Recipe pages are shared */
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.title,
+.list-item {
+    color: #EBD5AB;
+}
+
+.list-item {
+    margin: 25px 0;
+}
+
+.recipe-link {
+    color: #8BAE66;
+    font-size: 17px;
+}
+
+/* Recipes style and layouts */
+.recipe-container {
+    width: 750px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.recipe-image {
+    display: block;
+    margin: auto;
+    border: 3px solid #628141;
+}
+
+.subtitle {
+    color: #628141;
+}
+
+.text-content {
+    color: #EBD5AB;
+}
+
+.home-link {
+    border: 3px solid #628141;
+    background-color: #1B211A;
+    color: #8BAE66;
+    padding: 10px;
+}
+
+.home-link:hover {
+    background-color: #628141;
+    color: #1B211A;
+}
